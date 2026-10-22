@@ -10,7 +10,9 @@ Türkiye'deki freelancer'lar için Next.js (app router) vergi hesaplayıcı ve r
 ## Durum (son güncelleme: 22 Ekim 2026)
 - **AdSense "düşük değerli içerik" reddi (Ekim 2026).** Plan: mevcut ince sayfaları derinleştir (sayfa başına ~800–1.200 kelime, rakamlı örnek + `SSS` bileşeni), aynı konuda yeni kısa yazı açma; haftada ~2 sayfa; 4–6 hafta sonra, Search Console'da düzenli organik trafik görülünce yeniden başvuru. Menü/yapıyı sık değiştirme.
   - 22 Ekim (1. tur): Upwork, Fiverr, YouTube, Instagram sayfaları platforma özel içerik + örnek + SSS ile ~400 → ~800–960 kelime; aralarındaki benzerlik %38/%30 → %19/%15. `app/SSS.js` eklendi. `.row` tutarları artık bölünmüyor (nowrap).
-  - Sıradaki turlar: rehber yazıları (~250–400 kelime) 1.000+ kelimeye; diğer araç sayfalarına örnek + SSS; yeni uzun yazı olarak "yıllık beyanname adım adım".
+  - 22 Ekim (2. tur): yeni `rehber/yillik-beyanname-adim-adim` (~850 kelime içerik, rakamlı örnek: stopaj > vergi → iade); `freelancer-vergi-oder-mi` (3 kişi örneği, mükellefiyet açma adımları, maliyet, SSS) ve `fatura-mi-makbuz-mu` (aynı işin 3 belgeyle karşılaştırması, meslek örnekleri, SSS) derinleştirildi.
+  - Sıradaki turlar: `e-smm-nasil-kesilir`, `bag-kur-primi-2026`, `yurt-disindan-gelen-para`, `hangi-giderler-yazilabilir` derinleştirilecek; ardından araç sayfalarına (gelir vergisi, net gelir, makbuz, KDV) örnek + SSS.
+  - Not: JSX içindeki metinlerde düz çift tırnak yerine “ ” kullan (Python heredoc ile yazarken \" kaçışı kayboluyor).
 - 13 Ekim: 4 yeni rehber: Bağ-Kur primi 2026, vergi takvimi 2027, stopaj iadesi, hizmet ihracatı KDV istisnası. Takvim sayfasındaki tarihler (bayram/hafta sonu kaymaları) yıl değişince elle güncellenmeli.
 - 13 Ekim (2): `kira-geliri-vergisi-hesaplama` (VERGI.kira: 58.000 TL istisna, %15 götürü gider). Mali müşavir başvuru sayfası eklenip aynı gün kaldırıldı (anlaşmalı müşavir yok).
 - 13 Ekim: ana sayfaya WebSite/Organization şeması ve hisse-beyan linki; sitemap tarihi `VERGI.sonGuncellemeTarihi`'ne bağlandı. Araç/rehber şemaları (WebApplication/Article + Breadcrumb) `Kaynaklar.js` içinde üretiliyor; yeni sayfa `ARACLAR`/`REHBERLER`/`KAYNAKLAR` haritalarına eklenmeli.

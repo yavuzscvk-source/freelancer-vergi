@@ -40,6 +40,7 @@ const REHBERLER = {
   rehberTakvim: { href: "/rehber/vergi-takvimi-2027", ad: "Freelancer vergi takvimi 2027" },
   rehberStopaj: { href: "/rehber/stopaj-iadesi", ad: "Stopaj iadesi nasıl alınır?" },
   rehberKdvIstisna: { href: "/rehber/hizmet-ihracati-kdv-istisnasi", ad: "Yurt dışına hizmette KDV istisnası" },
+  rehberBeyanname: { href: "/rehber/yillik-beyanname-adim-adim", ad: "Yıllık gelir vergisi beyannamesi adım adım" },
 
 };
 
@@ -83,6 +84,7 @@ const KAYNAKLAR = {
   rehberTakvim: [GIB, GVK],
   rehberStopaj: [GVK, GIB],
   rehberKdvIstisna: [KDVTEB, GIB],
+  rehberBeyanname: [GVK, TARIFE, GIB],
   doviz: [KDVTEB, GIB],
   kira: [GVK, MEVZUAT, TARIFE],
 

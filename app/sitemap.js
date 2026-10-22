@@ -33,6 +33,7 @@ const YOLLAR = [
   "/rehber/yurt-ici-musteri-100-bin-tl",
   "/rehber/hangi-giderler-yazilabilir",
   "/rehber/hesaplanan-kdv-indirilecek-kdv",
+  "/rehber/yillik-beyanname-adim-adim",
   "/rehber/bag-kur-primi-2026",
   "/rehber/vergi-takvimi-2027",
   "/rehber/stopaj-iadesi",
