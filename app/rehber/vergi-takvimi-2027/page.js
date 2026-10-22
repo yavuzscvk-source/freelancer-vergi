@@ -43,7 +43,7 @@ export default function Yazi() {
 
       <h2>Yıl içindeki büyük tarihler</h2>
       <Tablo satirlar={YILLIK} />
-      <p>Dördüncü dönem geçici vergi 2022'de kaldırılmıştı. 7566 sayılı Kanun ile yeniden getirildi; 2026 yılının dördüncü dönemi için ilk beyan Şubat 2027'de verilecek. Geçici verginin nasıl hesaplandığını <Link href="/rehber/gecici-vergi-nedir">geçici vergi nedir</Link> yazısında anlattık.</p>
+      <p>Dördüncü dönem geçici vergi bir süre uygulanmıyordu; 7566 sayılı Kanun ile yeniden getirildi. 2026 yılının dördüncü dönemi için ilk beyan Şubat 2027'de verilecek. Geçici verginin nasıl hesaplandığını <Link href="/rehber/gecici-vergi-nedir">geçici vergi nedir</Link> yazısında anlattık.</p>
 
       <h2>Her ay tekrarlananlar</h2>
       <Tablo satirlar={AYLIK} />

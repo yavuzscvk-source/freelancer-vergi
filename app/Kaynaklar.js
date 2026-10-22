@@ -90,6 +90,32 @@ const KAYNAKLAR = {
 
 };
 
+// Eylül'den sonra eklenen veya değiştirilen rehber yazılarının güncelleme tarihi.
+// Listede olmayan sayfalar VERGI.sonGuncelleme tarihini gösterir.
+const GUNCELLEME = {
+  rehberEsmm: "2026-10-22",
+  rehberKdv: "2026-10-03",
+  rehberBagkur: "2026-10-13",
+  rehberKdvIstisna: "2026-10-13",
+  rehberStopaj: "2026-10-13",
+  rehberBelge: "2026-10-22",
+  rehberTemel: "2026-10-22",
+  rehberTakvim: "2026-10-22",
+  rehberBeyanname: "2026-10-22",
+  rehberGecici: "2026-10-22",
+  rehberGider: "2026-10-22",
+  rehberYurtIci: "2026-10-22",
+  rehberSirket: "2026-10-22",
+};
+const AYLAR = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"];
+
+function guncelleme(sayfa) {
+  const tarih = GUNCELLEME[sayfa];
+  if (!tarih) return { tarih: VERGI.sonGuncellemeTarihi, yazi: VERGI.sonGuncelleme };
+  const [yil, ay] = tarih.split("-");
+  return { tarih, yazi: `${AYLAR[Number(ay) - 1]} ${yil}` };
+}
+
 function schema(sayfa) {
   const rehberMi = Boolean(REHBERLER[sayfa]);
   const bilgi = REHBERLER[sayfa] || ARACLAR[sayfa];
@@ -103,7 +129,7 @@ function schema(sayfa) {
         headline: bilgi.ad,
         url,
         inLanguage: "tr-TR",
-        dateModified: VERGI.sonGuncellemeTarihi,
+        dateModified: guncelleme(sayfa).tarih,
         publisher: { "@type": "Organization", name: "Freelancer Vergi", url: SITE_URL },
       }
     : {
@@ -172,10 +198,7 @@ export default function Kaynaklar({ sayfa }) {
           ))}
         </ul>
         <p className="muted" style={{ marginTop: 14, marginBottom: 0 }}>
-          {VERGI.yil} yılı mevzuatına göre hazırlanmıştır. Son güncelleme: {VERGI.sonGuncelleme}.
-          Hesaplamalar bilgilendirme amaçlı tahmini sonuçlardır; kişisel durumunuz, giderleriniz,
-          mükellefiyet türünüz ve istisnalar sonucu değiştirebilir. Bu site mali müşavirlik veya
-          hukuki danışmanlık hizmeti sunmamaktadır.
+          {VERGI.yil} yılı mevzuatına göre hazırlanmıştır. Son güncelleme: {guncelleme(sayfa).yazi}.
         </p>
       </div>
          <Ortaklar />

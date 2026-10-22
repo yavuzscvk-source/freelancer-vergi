@@ -1,7 +1,7 @@
-import { ADSENSE_ID, ORTAKLAR } from "../lib/reklam";
+import { ADSENSE_ID, ORTAKLAR, REKLAM_GOSTER } from "../lib/reklam";
 
 export function ReklamAlani() {
-  if (!ADSENSE_ID) return null;
+  if (!REKLAM_GOSTER || !ADSENSE_ID) return null;
   return (
     <div style={{ margin: "28px 0", minHeight: 250 }}>
       <div className="muted" style={{ marginBottom: 4, fontSize: "0.78rem" }}>Reklam</div>
