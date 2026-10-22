@@ -29,7 +29,7 @@ function Tablo({ satirlar }) {
   return (
     <div className="card">
       {satirlar.map(([t, a]) => (
-        <div className="row" key={t + a}><span><strong>{t}</strong></span><span style={{ textAlign: "left", maxWidth: "62%" }}>{a}</span></div>
+        <div className="row" key={t + a}><span><strong>{t}</strong></span><span style={{ textAlign: "left", maxWidth: "62%", whiteSpace: "normal", flexShrink: 1 }}>{a}</span></div>
       ))}
     </div>
   );

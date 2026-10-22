@@ -96,7 +96,7 @@ input[type="text"]:focus, input[type="date"]:focus, select:focus {
 .results > strong { display: block; margin-bottom: 4px; }
 
 .row { display: flex; justify-content: space-between; gap: 12px; padding: 9px 0; border-bottom: 1px dotted var(--line); }
-.row span:last-child { text-align: right; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.row span:last-child { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; flex-shrink: 0; }
 .row span:first-child { min-width: 0; }
 .row.total { font-weight: 800; font-size: 1.1rem; padding-top: 12px; border-bottom: 3px double var(--ink); }
 
