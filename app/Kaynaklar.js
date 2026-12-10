@@ -95,7 +95,8 @@ const KAYNAKLAR = {
 const GUNCELLEME = {
   rehberEsmm: "2026-10-22",
   rehberKdv: "2026-10-03",
-  rehberBagkur: "2026-10-13",
+  rehberBagkur: "2026-12-10",
+  rehberYurtdisi: "2026-12-10",
   rehberKdvIstisna: "2026-10-13",
   rehberStopaj: "2026-10-13",
   rehberBelge: "2026-10-22",
