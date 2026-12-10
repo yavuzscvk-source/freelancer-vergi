@@ -7,7 +7,7 @@ Türkiye'deki freelancer'lar için Next.js (app router) vergi hesaplayıcı ve r
 - `app/sitemap.js` (YOLLAR dizisi): yeni sayfa eklenince buraya da eklenmeli.
 - `lib/reklam.js`: `ADSENSE_ID` (aktif), `GOOGLE_ADS_ID` (boş, kampanya kapalı), `ORTAKLAR` (affiliate, şimdilik boş). `public/ads.txt` AdSense için.
 
-## Durum (son güncelleme: 22 Ekim 2026)
+## Durum (son güncelleme: 10 Aralık 2026)
 - **AdSense "düşük değerli içerik" reddi (Ekim 2026).** Plan: mevcut ince sayfaları derinleştir (sayfa başına ~800–1.200 kelime, rakamlı örnek + `SSS` bileşeni), aynı konuda yeni kısa yazı açma; haftada ~2 sayfa; 4–6 hafta sonra, Search Console'da düzenli organik trafik görülünce yeniden başvuru. Menü/yapıyı sık değiştirme.
   - 22 Ekim (1. tur): Upwork, Fiverr, YouTube, Instagram sayfaları platforma özel içerik + örnek + SSS ile ~400 → ~800–960 kelime; aralarındaki benzerlik %38/%30 → %19/%15. `app/SSS.js` eklendi. `.row` tutarları artık bölünmüyor (nowrap).
   - 22 Ekim (2. tur): yeni `rehber/yillik-beyanname-adim-adim` (~850 kelime içerik, rakamlı örnek: stopaj > vergi → iade); `freelancer-vergi-oder-mi` (3 kişi örneği, mükellefiyet açma adımları, maliyet, SSS) ve `fatura-mi-makbuz-mu` (aynı işin 3 belgeyle karşılaştırması, meslek örnekleri, SSS) derinleştirildi.
@@ -21,6 +21,7 @@ Türkiye'deki freelancer'lar için Next.js (app router) vergi hesaplayıcı ve r
 - 13 Ekim: ana sayfaya WebSite/Organization şeması ve hisse-beyan linki; sitemap tarihi `VERGI.sonGuncellemeTarihi`'ne bağlandı. Araç/rehber şemaları (WebApplication/Article + Breadcrumb) `Kaynaklar.js` içinde üretiliyor; yeni sayfa `ARACLAR`/`REHBERLER`/`KAYNAKLAR` haritalarına eklenmeli.
 - 11 Ekim: AdSense eklendi.
 - 3–7 Ekim: KDV rehberi eklendi, sitemap düzenlendi, `sahis-sirketi-maliyet` → `sahis-sirketi-maliyeti` olarak taşındı.
+- 10 Aralık: `.claude/` eklendi (burakozerweb "5 eklenti" rehberinden uygun olanlar): `claude-code-setup` eklentisi açık ("bu proje için Claude Code otomasyonları öner"); `.claude/hooks/sayfa_kontrol.py` `app/<yol>/page.js` yazılınca sitemap `YOLLAR` ve `Kaynaklar.js` kaydı eksikse uyarır; `/yeni-sayfa` skill'i sayfa ekleme/derinleştirme kontrol listesi. OmniRoute/Headroom (üçüncü taraf proxy), Claude-Mem (bulut oturumunda hafıza kalıcı değil; bu dosya o işi görüyor) ve Task Observer (küçük kurulum için ağır) eklenmedi.
 
 ## Kullanıcı ve çalışma şekli
 - Kullanıcıyla Türkçe konuş. Saat dilimi: Europe/Istanbul (UTC+3).
