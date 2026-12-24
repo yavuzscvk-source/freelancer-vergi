@@ -23,7 +23,6 @@ Türkiye'deki freelancer'lar için Next.js (app router) vergi hesaplayıcı ve r
 - 11 Ekim: AdSense eklendi.
 - 3–7 Ekim: KDV rehberi eklendi, sitemap düzenlendi, `sahis-sirketi-maliyet` → `sahis-sirketi-maliyeti` olarak taşındı.
 - 10 Aralık: `.claude/` eklendi (burakozerweb "5 eklenti" rehberinden uygun olanlar): `claude-code-setup` eklentisi açık ("bu proje için Claude Code otomasyonları öner"); `.claude/hooks/sayfa_kontrol.py` `app/<yol>/page.js` yazılınca sitemap `YOLLAR` ve `Kaynaklar.js` kaydı eksikse uyarır; `/yeni-sayfa` skill'i sayfa ekleme/derinleştirme kontrol listesi. OmniRoute/Headroom (üçüncü taraf proxy), Claude-Mem (bulut oturumunda hafıza kalıcı değil; bu dosya o işi görüyor) ve Task Observer (küçük kurulum için ağır) eklenmedi.
-- 24 Aralık: 4 ajan becerisi eklendi (kullanıcının gönderdiği “4 yapay zeka ajanı” videosundan uyarlandı): `/icerik-ajani` (tek kaynaktan haftalık paylaşım, çıktı `icerik/`; ilk paket `stopaj-iadesi`), `/gelen-kutusu` (Gmail bağlantısı gerekir), `/musteri-bulucu` (Portfolyo demolarıyla), `/destek-ajani`. Hepsi yalnızca taslak üretir, göndermez. Depo herkese açık: mail içeriği, aday listesi ve kişisel bilgi buraya yazılmaz.
 
 ## Kullanıcı ve çalışma şekli
 - Kullanıcıyla Türkçe konuş. Saat dilimi: Europe/Istanbul (UTC+3).
